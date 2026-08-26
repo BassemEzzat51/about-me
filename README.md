@@ -2,7 +2,7 @@
 
 Mechatronics Engineering researcher at Erciyes University (Kayseri, Türkiye),
 working on **energy-efficient neuromorphic computing**, **brain-computer
-interfaces**, and **medical imaging** — with a secondary track in robotics
+interfaces**, and **medical imaging** — with a main track in robotics
 (PX4 / ROS 2 / Gazebo).
 
 - 🔬 Currently building spiking neural networks for EEG motor-imagery
